@@ -1806,12 +1806,8 @@ class MzMLAssessor:
             self.metadata['state']['code'] = code
             self.metadata['state']['message'] = message
 
-        #### In verbose mode, print out warnings and errors
-        if self.verbose >= 1:
-            eprint(full_message)
-        else:
-            if status == 'ERROR':
-                eprint(full_message)
+        #### Always report warnings and errors
+        eprint(full_message)
 
 ####################################################################################################
 #### Gaussian function used for curve fitting

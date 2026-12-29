@@ -589,8 +589,8 @@ class SDRFHandler:
         else:
             self.problems[category]['codes'][code] += 1
 
-        if self.verbose >= 1:
-            eprint(full_message)
+        #### Always report warnings and errors
+        eprint(full_message)
 
 
 
