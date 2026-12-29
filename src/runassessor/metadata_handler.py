@@ -929,8 +929,9 @@ class MetadataHandler:
             self.metadata['state']['status'] = status
             self.metadata['state']['code'] = code
             self.metadata['state']['message'] = message
-            if self.verbose >= 1:
-                eprint(full_message)
+
+        #### Always report warnings and errors
+        eprint(full_message)
 
 
 ####################################################################################################
